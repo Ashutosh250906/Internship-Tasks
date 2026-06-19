@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearnHub | E-Learning Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">📚 LearnHub</div>
+    <div class="nav-right">
+      <span class="overall-progress">Progress: <b id="overallPercent">0%</b></span>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>Upskill with Top Courses</h1>
+    <p>Learn at your pace. Track progress. Get certified.</p>
+  </section>
+
+  <section class="courses">
+    <h2>Available Courses</h2>
+    <div class="course-grid" id="courseGrid">
+      <!-- Courses will load via JS -->
+    </div>
+  </section>
+
+
+  <div class="modal" id="videoModal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal()">&times;</span>
+      <h3 id="modalTitle">Course Title</h3>
+      <div class="video-wrapper">
+        <iframe id="videoFrame" src="" frameborder="0" allowfullscreen></iframe>
+      </div>
+      <button class="btn-complete" onclick="markComplete()">Mark as Completed</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 LearnHub. Built with HTML, CSS & JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
